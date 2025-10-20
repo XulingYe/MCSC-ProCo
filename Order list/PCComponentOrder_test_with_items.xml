@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--PC Component Order Example--> 
+<ProcessPlan>
+    <ProcessInfo>
+        <Currency>EUR</Currency>
+    </ProcessInfo>
+	
+	<ProcessUnit ID="PCC1">
+        <ShortDescription>First order</ShortDescription>
+        <LongDescription> First PC component order </LongDescription>
+        <TotalQuantities>1</TotalQuantities>
+        <Unit>Piece</Unit>
+        <TotalPriceNet>1200</TotalPriceNet>
+		<OrderDate>2022-10-01</OrderDate>
+		<DueDate>2022-11-10</DueDate>
+		<Items>
+            <Item ID="PCC1-1" GUID="1mekfc_359F9LntX9PSF9E" WID="13861">
+                <Quantities>1</Quantities>
+                <Unit>Piece</Unit>
+                <TotalPriceNet>350</TotalPriceNet>
+                <ShortDescription>First PC component</ShortDescription>
+            </Item>
+			<Item ID="PCC1-2" GUID="1mekfc_359F9LntX9PSF9D" WID="13828">
+                <Quantities>1</Quantities>
+                <Unit>Piece</Unit>
+                <TotalPriceNet>350</TotalPriceNet>
+                <ShortDescription>Second PC component</ShortDescription>
+            </Item>
+			<Item ID="PCC1-3" GUID="1mekfc_359F9LntX9PSF9C" WID="13795">
+                <Quantities>1</Quantities>
+                <Unit>Piece</Unit>
+                <TotalPriceNet>500</TotalPriceNet>
+                <ShortDescription>Third PC component</ShortDescription>
+            </Item>
+		</Items>
+    </ProcessUnit>
+	
+	<ProcessUnit ID="PCC2">
+        <ShortDescription>Second order</ShortDescription>
+        <LongDescription> Second PC component order </LongDescription>
+        <TotalQuantities>1</TotalQuantities>
+        <Unit>Piece</Unit>
+        <TotalPriceNet>700</TotalPriceNet>
+        <OrderDate>2022-10-07</OrderDate>
+		<DueDate>2022-11-17</DueDate>
+		<Items>
+            <Item ID="PCC2-1" GUID="2hYIM8Ftz6Dx2dnMDBbLiv" WID="28307">
+                <Quantities>1</Quantities>
+                <Unit>Piece</Unit>
+                <TotalPriceNet>700</TotalPriceNet>
+                <ShortDescription>First PC component of second order</ShortDescription>
+            </Item>
+		</Items>
+    </ProcessUnit>
+	
+	<ProcessUnit ID="PCC3">
+        <ShortDescription>Third order</ShortDescription>
+        <LongDescription> second PC component order </LongDescription>
+        <TotalQuantities>1</TotalQuantities>
+        <Unit>Piece</Unit>
+        <TotalPriceNet>3000</TotalPriceNet>
+        <OrderDate>2022-10-15</OrderDate>
+		<DueDate>2022-11-25</DueDate>
+		<Items>
+            <Item ID="PCC3-1" GUID="0dkvDXv4XDxv$haOQOJrEd" WID="28054">
+                <Quantities>1</Quantities>
+                <Unit>Piece</Unit>
+                <TotalPriceNet>1500</TotalPriceNet>
+                <ShortDescription>First PC component of third order</ShortDescription>
+            </Item>
+			<Item ID="PCC3-2" GUID="0dkvDXv4XDxv$haOQOJrmS" WID="28021">
+                <Quantities>1</Quantities>
+                <Unit>Piece</Unit>
+                <TotalPriceNet>1500</TotalPriceNet>
+                <ShortDescription>Second PC component of third order</ShortDescription>
+            </Item>
+		</Items>
+    </ProcessUnit>
+
+</ProcessPlan>
