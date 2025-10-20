@@ -1,6 +1,9 @@
 # MCSC-ProCo
 Demo-system of MCSC-ProCo
 
+## Demo Video
+The Demo-system is tested and recorded as a video, which can be viewed here: https://ruhr-uni-bochum.sciebo.de/s/eQ3S5EytqNQr3Kx
+
 ## Citation
 
 If you use this code in your research, please cite it as follows:
