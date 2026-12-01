@@ -8,7 +8,7 @@ The Demo-system is tested and recorded as a video, which can be viewed here: htt
 
 If you use this code in your research, please cite it as follows:
 
-**Ningshuang Zeng, Xuling Ye, Shiqi Chen, Yan Liu, and Qiming Li**, _Transforming Modular Construction Supply Chains: Integrat-ing Smart Contracts and Robotic Process Automation (RPA) for Enhanced Coordination and Automation_, 2025. Journal: Applied Sciences (1st Revision).
+**Ningshuang Zeng, Xuling Ye, Shiqi Chen, Yan Liu, and Qiming Li**, _Transforming Modular Construction Supply Chains: Integrat-ing Smart Contracts and Robotic Process Automation (RPA) for Enhanced Coordination and Automation_, Applied Sciences, 2025, 15(21), 11670, https://doi.org/10.3390/app152111670.
 
 
 
